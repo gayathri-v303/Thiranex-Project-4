@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="weather-container">
+        <h1>Weather Dashboard</h1>
+        <p>Search for the weather in your city</p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="city-input"
+                placeholder="Enter city name"
+            >
+            <button id="search-btn">Search</button>
+        </div>
+        <button id="location-btn">📍 Use My Location</button>
+
+        <p id="message">
+            <span id="loader"></span>
+        </p>
+
+        <div id="weather-info">
+            <h2 id="city-name">City Name</h2>
+            <div id="weather-icon">🌤️</div>
+            <p id="description">Weather condition</p>
+            <h1 id="temperature">-- °C</h1>
+
+            <div class="weather-details">
+                <div>
+                    <h3>Humidity</h3>
+                    <p id="humidity">-- %</p>
+                </div>
+
+                <div>
+                    <h3>Wind Speed</h3>
+                    <p id="wind-speed">-- km/h</p>
+                </div>
+            </div>
+        </div>
+            <footer>
+    <p>© 2026 Weather Dashboard | Built with HTML, CSS and JavaScript</p>
+    <p>Weather data provided by Open-Meteo</p>
+</footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
